@@ -1,0 +1,9 @@
+#EXTM3U
+# Reviewer technical test media; not live TV. Two formats of the SAME CC BY 3.0 film.
+# Big Buck Bunny (c) 2008 Blender Foundation / www.bigbuckbunny.org
+# License: https://peach.blender.org/about/ ; https://creativecommons.org/licenses/by/3.0/
+# Test hosting reference: https://test-streams.mux.dev/
+#EXTINF:-1 type="movie" group-title="Movies - Authorized CC test" tvg-id="bbb-review-hls-adaptive",Big Buck Bunny - Adaptive HLS - CC BY 3.0
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 type="movie" group-title="Movies - Authorized CC test" tvg-id="bbb-review-hls-480",Big Buck Bunny - 480p HLS fallback - CC BY 3.0
+https://test-streams.mux.dev/x36xhzz/url_6/193039199_mp4_h264_aac_hq_7.m3u8
